@@ -1,0 +1,141 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Paystack 1.0.0\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: fr_FR\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Domain: paystack-gateway\n"
+
+#. Plugin Name of the plugin
+#: paystack-gateway.php
+msgid "ZestCart Paystack"
+msgstr "ZestCart Paystack"
+
+#. Description of the plugin
+#: paystack-gateway.php
+msgid "Take payments with Paystack (cards, bank transfer, USSD, mobile money) in ZestCart."
+msgstr "Encaissez avec Paystack (cartes, virement bancaire, USSD, mobile money) dans ZestCart."
+
+#. Author of the plugin
+#: paystack-gateway.php
+msgid "ZestCart"
+msgstr "ZestCart"
+
+#: src/class-paystack-gateway.php:54
+#: src/manifest-strings.php:10
+msgid "Paystack"
+msgstr "Paystack"
+
+#: src/class-paystack-gateway.php:61
+msgid "Pay by card, bank transfer, USSD or mobile money on Paystack’s secure page."
+msgstr "Payez par carte, virement bancaire, USSD ou mobile money sur la page sécurisée de Paystack."
+
+#: src/class-paystack-gateway.php:73
+msgid "Secret key"
+msgstr "Clé secrète"
+
+#: src/class-paystack-gateway.php:75
+msgid "Paystack dashboard → Settings → API Keys & Webhooks. Starts with sk_test_ or sk_live_. Test and live use the same API address, so the key alone decides which one you are on."
+msgstr "Tableau de bord Paystack → Settings → API Keys & Webhooks. Commence par sk_test_ ou sk_live_. Test et production utilisent la même adresse d’API : seule la clé détermine le mode."
+
+#: src/class-paystack-gateway.php:79
+msgid "Webhook signing secret"
+msgstr "Secret de signature du webhook"
+
+#: src/class-paystack-gateway.php:80
+msgid "Starts with whsec_. This is not your API secret key. Without it, older-style webhooks are still verified with the API secret key; with it, both styles are checked correctly."
+msgstr "Commence par whsec_. Ce n’est pas votre clé secrète d’API. Sans lui, les webhooks à l’ancienne restent vérifiés avec la clé secrète d’API ; avec lui, les deux formats sont vérifiés correctement."
+
+#: src/class-paystack-gateway.php:84
+msgid "Payment channels"
+msgstr "Canaux de paiement"
+
+#: src/class-paystack-gateway.php:85
+msgid "Comma-separated channels to offer, e.g. card,bank_transfer,ussd,mobile_money. Leave blank to let Paystack show everything enabled on your account."
+msgstr "Canaux à proposer, séparés par des virgules, par ex. card,bank_transfer,ussd,mobile_money. Laissez vide pour que Paystack affiche tout ce qui est activé sur votre compte."
+
+#: src/class-paystack-gateway.php:117
+msgid "This doesn’t look like a Paystack secret key. It starts with sk_test_ or sk_live_."
+msgstr "Cela ne ressemble pas à une clé secrète Paystack. Elle commence par sk_test_ ou sk_live_."
+
+#: src/class-paystack-gateway.php:121
+msgid "Paystack webhook signing secrets start with whsec_."
+msgstr "Les secrets de signature de webhook Paystack commencent par whsec_."
+
+#. translators: %s: Paystack error.
+#: src/class-paystack-gateway.php:161
+#, php-format
+msgid "Paystack couldn’t start the payment: %s"
+msgstr "Paystack n’a pas pu lancer le paiement : %s"
+
+#: src/class-paystack-gateway.php:162
+msgid "We couldn’t start the Paystack payment. You haven’t been charged. Please try again."
+msgstr "Nous n’avons pas pu lancer le paiement Paystack. Vous n’avez pas été débité. Veuillez réessayer."
+
+#: src/class-paystack-gateway.php:171
+msgid "Paystack returned no payment page."
+msgstr "Paystack n’a renvoyé aucune page de paiement."
+
+#: src/class-paystack-gateway.php:172
+msgid "We couldn’t open the Paystack payment page. You haven’t been charged."
+msgstr "Nous n’avons pas pu ouvrir la page de paiement Paystack. Vous n’avez pas été débité."
+
+#. translators: %s: Paystack reference.
+#: src/class-paystack-gateway.php:181
+#, php-format
+msgid "Sent to Paystack (reference %s)."
+msgstr "Envoyé à Paystack (référence %s)."
+
+#: src/class-paystack-gateway.php:262
+msgid "This order has no Paystack payment to refund."
+msgstr "Cette commande n’a aucun paiement Paystack à rembourser."
+
+#. translators: %s: Paystack error.
+#: src/class-paystack-gateway.php:276
+#, php-format
+msgid "Paystack refused the refund: %s"
+msgstr "Paystack a refusé le remboursement : %s"
+
+#: src/class-paystack-gateway.php:308
+msgid "There is no saved Paystack authorization for this subscription."
+msgstr "Aucune autorisation Paystack n’est enregistrée pour cet abonnement."
+
+#: src/class-paystack-gateway.php:329
+msgid "We couldn’t reach Paystack."
+msgstr "Impossible de joindre Paystack."
+
+#: src/class-paystack-gateway.php:357
+msgid "Paystack declined the stored card."
+msgstr "Paystack a refusé la carte enregistrée."
+
+#. translators: 1: amount paid, 2: order total.
+#: src/class-paystack-gateway.php:392
+#, php-format
+msgid "Paystack confirms a payment of %1$d but the order is %2$d; not marked paid."
+msgstr "Paystack confirme un paiement de %1$d mais la commande est de %2$d ; elle n’est pas marquée payée."
+
+#: src/class-paystack-gateway.php:400
+msgid "Paystack confirms a payment in another currency; not marked paid."
+msgstr "Paystack confirme un paiement dans une autre devise ; la commande n’est pas marquée payée."
+
+#: src/class-paystack-gateway.php:428
+msgid "Paystack didn’t mark this payment reusable; renewals will be paid by link."
+msgstr "Paystack n’a pas marqué ce paiement comme réutilisable ; les renouvellements seront payés par lien."
+
+#: src/class-paystack-gateway.php:435
+msgid "Paystack returned no customer email for this payment; renewals will be paid by link."
+msgstr "Paystack n’a renvoyé aucun e-mail client pour ce paiement ; les renouvellements seront payés par lien."
+
+#: src/class-paystack-gateway.php:441
+msgid "Card"
+msgstr "Carte"
+
+#: src/class-paystack-gateway.php:445
+msgid "Saved Paystack authorization"
+msgstr "Autorisation Paystack enregistrée"
+
+#: src/manifest-strings.php:11
+msgid "Take payments with Paystack: cards, bank transfer, USSD and mobile money, on Paystack's own payment page."
+msgstr "Encaissez avec Paystack : cartes, virement bancaire, USSD et mobile money, sur la page de paiement de Paystack."

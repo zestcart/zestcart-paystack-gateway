@@ -1,0 +1,19 @@
+{
+	"manifest": 1,
+	"slug": "paystack-gateway",
+	"name": "Paystack",
+	"version": "1.0.2",
+	"description": "Take payments with Paystack: cards, bank transfer, USSD and mobile money, on Paystack's own payment page.",
+	"author": "ZestCart",
+	"author_url": "https://zestcart.io",
+	"text_domain": "paystack-gateway",
+	"requires": {
+		"zestcart": "0.1",
+		"php": "8.1",
+		"wp": "6.7"
+	},
+	"bootstrap": "src/bootstrap.php",
+	"permissions": [
+		"payments"
+	]
+}

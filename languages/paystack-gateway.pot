@@ -1,0 +1,147 @@
+# Copyright (C) 2026 ZestCart
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: ZestCart Paystack 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/paystack-gateway\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-11-26T18:15:00+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: paystack-gateway\n"
+
+#. Plugin Name of the plugin
+#: paystack-gateway.php
+msgid "ZestCart Paystack"
+msgstr ""
+
+#. Description of the plugin
+#: paystack-gateway.php
+msgid "Take payments with Paystack (cards, bank transfer, USSD, mobile money) in ZestCart."
+msgstr ""
+
+#. Author of the plugin
+#: paystack-gateway.php
+msgid "ZestCart"
+msgstr ""
+
+#: src/class-paystack-gateway.php:54
+#: src/manifest-strings.php:10
+msgid "Paystack"
+msgstr ""
+
+#: src/class-paystack-gateway.php:61
+msgid "Pay by card, bank transfer, USSD or mobile money on Paystack’s secure page."
+msgstr ""
+
+#: src/class-paystack-gateway.php:73
+msgid "Secret key"
+msgstr ""
+
+#: src/class-paystack-gateway.php:75
+msgid "Paystack dashboard → Settings → API Keys & Webhooks. Starts with sk_test_ or sk_live_. Test and live use the same API address, so the key alone decides which one you are on."
+msgstr ""
+
+#: src/class-paystack-gateway.php:79
+msgid "Webhook signing secret"
+msgstr ""
+
+#: src/class-paystack-gateway.php:80
+msgid "Starts with whsec_. This is not your API secret key. Without it, older-style webhooks are still verified with the API secret key; with it, both styles are checked correctly."
+msgstr ""
+
+#: src/class-paystack-gateway.php:84
+msgid "Payment channels"
+msgstr ""
+
+#: src/class-paystack-gateway.php:85
+msgid "Comma-separated channels to offer, e.g. card,bank_transfer,ussd,mobile_money. Leave blank to let Paystack show everything enabled on your account."
+msgstr ""
+
+#: src/class-paystack-gateway.php:117
+msgid "This doesn’t look like a Paystack secret key. It starts with sk_test_ or sk_live_."
+msgstr ""
+
+#: src/class-paystack-gateway.php:121
+msgid "Paystack webhook signing secrets start with whsec_."
+msgstr ""
+
+#. translators: %s: Paystack error.
+#: src/class-paystack-gateway.php:161
+#, php-format
+msgid "Paystack couldn’t start the payment: %s"
+msgstr ""
+
+#: src/class-paystack-gateway.php:162
+msgid "We couldn’t start the Paystack payment. You haven’t been charged. Please try again."
+msgstr ""
+
+#: src/class-paystack-gateway.php:171
+msgid "Paystack returned no payment page."
+msgstr ""
+
+#: src/class-paystack-gateway.php:172
+msgid "We couldn’t open the Paystack payment page. You haven’t been charged."
+msgstr ""
+
+#. translators: %s: Paystack reference.
+#: src/class-paystack-gateway.php:181
+#, php-format
+msgid "Sent to Paystack (reference %s)."
+msgstr ""
+
+#: src/class-paystack-gateway.php:262
+msgid "This order has no Paystack payment to refund."
+msgstr ""
+
+#. translators: %s: Paystack error.
+#: src/class-paystack-gateway.php:276
+#, php-format
+msgid "Paystack refused the refund: %s"
+msgstr ""
+
+#: src/class-paystack-gateway.php:308
+msgid "There is no saved Paystack authorization for this subscription."
+msgstr ""
+
+#: src/class-paystack-gateway.php:329
+msgid "We couldn’t reach Paystack."
+msgstr ""
+
+#: src/class-paystack-gateway.php:357
+msgid "Paystack declined the stored card."
+msgstr ""
+
+#. translators: 1: amount paid, 2: order total.
+#: src/class-paystack-gateway.php:392
+#, php-format
+msgid "Paystack confirms a payment of %1$d but the order is %2$d; not marked paid."
+msgstr ""
+
+#: src/class-paystack-gateway.php:400
+msgid "Paystack confirms a payment in another currency; not marked paid."
+msgstr ""
+
+#: src/class-paystack-gateway.php:428
+msgid "Paystack didn’t mark this payment reusable; renewals will be paid by link."
+msgstr ""
+
+#: src/class-paystack-gateway.php:435
+msgid "Paystack returned no customer email for this payment; renewals will be paid by link."
+msgstr ""
+
+#: src/class-paystack-gateway.php:441
+msgid "Card"
+msgstr ""
+
+#: src/class-paystack-gateway.php:445
+msgid "Saved Paystack authorization"
+msgstr ""
+
+#: src/manifest-strings.php:11
+msgid "Take payments with Paystack: cards, bank transfer, USSD and mobile money, on Paystack's own payment page."
+msgstr ""
